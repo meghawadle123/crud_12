@@ -1,0 +1,8 @@
+export interface Istudent{
+    fname: string;
+    lname: string;
+    email: string;
+    contact: number;
+    stdid: string;
+    isactive: boolean;
+}
